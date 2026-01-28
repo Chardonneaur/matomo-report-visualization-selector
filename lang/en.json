@@ -1,0 +1,18 @@
+{
+    "ReportVisualizationSelector": {
+        "PluginDescription": "Select visualization types per-report in scheduled email reports",
+        "PerReportVisualization": "Per-Report Visualization",
+        "VisualizationType": "Visualization",
+        "UseGlobalSetting": "Use Global Setting",
+        "TableOnly": "Table Only",
+        "VerticalBarChart": "Vertical Bar Chart",
+        "HorizontalBarChart": "Horizontal Bar Chart",
+        "PieChart": "Pie Chart",
+        "Pie3DChart": "3D Pie Chart",
+        "EvolutionGraph": "Evolution Graph (Line)",
+        "TableAndGraph": "Table + Graph",
+        "SelectVisualizationHelp": "Choose how each report should be displayed in the email. Select 'Use Global Setting' to use the default format specified above.",
+        "NoReportSelected": "Select reports above to configure their visualization.",
+        "BarChart": "Bar Chart"
+    }
+}

@@ -1,0 +1,72 @@
+// ReportVisualizationSelector Plugin Styles
+
+.reportVisualizationSelector {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+
+  h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .visualization-help {
+    margin-bottom: 15px;
+    font-size: 12px;
+    color: #666;
+  }
+
+  .visualization-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .visualization-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 10px;
+    margin-bottom: 5px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    .report-name {
+      flex: 1;
+      font-size: 13px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      padding-right: 15px;
+    }
+
+    .visualization-select {
+      flex-shrink: 0;
+      width: 180px;
+
+      select {
+        width: 100%;
+        padding: 5px 8px;
+        font-size: 12px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        background-color: #fff;
+      }
+    }
+  }
+
+  .no-reports-selected {
+    color: #999;
+    font-style: italic;
+    font-size: 12px;
+  }
+}

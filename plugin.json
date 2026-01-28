@@ -1,0 +1,24 @@
+{
+    "name": "ReportVisualizationSelector",
+    "description": "Select visualization types per-report in scheduled email reports. Choose table, bar chart, pie chart, evolution graph, or other visualization types individually for each report.",
+    "version": "1.0.0",
+    "theme": false,
+    "require": {
+        "piwik": ">=5.0.0,<6.0.0"
+    },
+    "authors": [
+        {
+            "name": "Matomo Plugin Developer",
+            "homepage": "https://matomo.org"
+        }
+    ],
+    "license": "GPL v3+",
+    "homepage": "https://matomo.org",
+    "keywords": [
+        "scheduled reports",
+        "visualization",
+        "email reports",
+        "charts",
+        "graphs"
+    ]
+}
